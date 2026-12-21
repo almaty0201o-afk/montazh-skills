@@ -1,0 +1,31 @@
+Медиа, которые НЕ скопированы в шаблон (файлы больше 2 МБ)
+==========================================================
+
+Оригиналы лежат в:
+C:\Users\nur_s\Desktop\CLAUDE скиллы\рилс идеи\сайт\BREW92_site\media\
+(та же копия: ...\сайт\media\ и в архиве ...\сайт\BREW92_site.zip)
+
+Пропущены:
+- media/hero_live.mp4        (4.3 MB)  живая петля входа 16:9, 1920x1080, 30 к/с, без звука
+- media/room_bar.mp4         (4.9 MB)  остановка The Bar 16:9
+- media/room_baristas.mp4    (4.8 MB)  остановка Baristas 16:9
+- media/room_counter.mp4     (2.6 MB)  остановка The Counter 16:9
+- media/room_moments.mp4     (5.4 MB)  остановка Moments 16:9
+- media/room_bar_v.mp4       (2.1 MB)  The Bar 9:16 для телефона
+- media/room_moments_v.mp4   (2.6 MB)  Moments 9:16 для телефона
+
+Скопированы: все постеры *.jpg (16:9 и *_v.jpg), hero_poster.jpg,
+hero_live_v.mp4, room_baristas_v.mp4, room_counter_v.mp4, 10 фото пачек в media/beans/.
+
+Для нового клиента видео всё равно заменяются его съёмкой. Имена файлов
+сайт ожидает такие: hero_live(.mp4/.jpg/_v.mp4/_v.jpg), room_<id>(.mp4/.jpg/_v.mp4/_v.jpg),
+hero_poster.jpg. Список остановок задаётся в массиве ROOMS в index.html.
+
+Плейсхолдеры в index.html и README.txt: {{WHATSAPP_NUMBER}}, {{PHONE}}, {{EMAIL}}.
+
+tools/ — скрипты из сессии (Python + OpenCV + ffmpeg):
+- lock.py    фиксация кадра «как со штатива» по кадру-эталону (ECC euclidean), вывод 1920x1080 30 к/с
+             python lock.py <src.MOV> <start_s> <dur_s> <out.mp4>
+- resid.py   замер дрожи: дрейф от первого кадра и сдвиг кадр-к-кадру (проверка «не трясётся»)
+- motion.py  поиск самого спокойного 3-секундного окна в исходнике
+- reframe.py где движение людей → центр вертикальной вырезки 9:16

@@ -1,0 +1,33 @@
+﻿Тяжёлые исходники (>2 МБ) не скопированы. Лежат в исходной папке проекта ТУСА:
+C:\Users\nur_s\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\scratch-workspaces\2a736f06-c0de-405a-beae-000e0ec20b50\aa253ea0-8e34-421b-9ab9-bae469fa21ce\scratch-2026-12-16-a7c042\gen
+
+Файл | МБ | что это
+center-green.png | 4.0
+coffee-raw.png | 8.9
+coffee2-raw.png | 8.7
+cottage-raw.png | 8.0
+cottage-vert-raw.png | 6.6
+cottage2-raw.png | 7.9
+duo-green.png | 3.8
+duo-raw.png | 5.7
+duo2-green.png | 4.0
+hero-1-green.png | 3.0
+hero-2-green.png | 3.1
+hero-3-green.png | 3.4
+hero-3-raw.png | 5.0
+hero-4-green.png | 3.3
+left-green.png | 3.3
+left2-green.png | 3.8
+party-raw.png | 8.6
+party2-raw.png | 9.0
+party3-raw.png | 9.3
+party4-raw.png | 8.2
+right-green.png | 4.0
+right2-green.png | 3.9
+tennis-green.png | 4.9
+tennis-sit-green.png | 4.9
+tennis2-green.png | 3.8
+
+*-raw.png — сырые кадры из CapCut (Nano Banana 3), *-green.png — те же кадры на хромакее #00FF00 до вырезки.
+Готовые веб-версии (вырезанные PNG и JPG с плёнкой) лежат в template/img/ — все до 2 МБ.
+refs/face1-3.jpg (фото лица заказчика) в шаблон намеренно не скопированы: личные фото.
