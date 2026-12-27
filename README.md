@@ -55,7 +55,7 @@
 | `hyperframes*`, `media-use`, `reverse-any-video`, `style-sampling` | видео из кода, повтор чужого ролика, готовые стили |
 | `proxima-sites`, `tusa-event-site`, `brew92-coffee-site`, `bigroup-realty-site`, `kairat-club-site` | сайты: общие правила, мероприятие, кофейня, ЖК, футбольный клуб |
 
-**Не вошли:** `capcut-effects` и `yt-claude-montage` (им нужен CapCut на компьютере).
+**Частично:** `capcut-effects` и `yt-claude-montage` — в облаке рисуют эффекты прозрачными клипами, вставка в проект CapCut только на компьютере.
 
 ## Ограничения
 - Видеокарты в облаке нет — распознавание и рендер медленнее, чем на хорошем ноутбуке.

@@ -7,7 +7,7 @@ import fs from 'fs';
 import path from 'path';
 import { execFileSync } from 'child_process';
 const [html, vin, vout] = process.argv.slice(2);
-const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+const CHROME = process.platform === 'linux' ? '/usr/bin/google-chrome' : 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const browser = await puppeteer.launch({ headless: true, executablePath: CHROME, args: ['--allow-file-access-from-files', '--disable-web-security'] });
 const p = await browser.newPage();
 await p.setViewport({ width: 1080, height: 1920 });
