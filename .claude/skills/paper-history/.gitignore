@@ -1,8 +1,6 @@
 .venv/
 _test/
 __pycache__/
-engine/data/*.js
-engine/data/*.json
 **/project/
 **/sources/
 **/snaps*/
